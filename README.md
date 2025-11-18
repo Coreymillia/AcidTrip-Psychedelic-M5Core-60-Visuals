@@ -1,4 +1,4 @@
-# M5Core Psychedelic Screensavers
+# M5Core Psychedelic AcidTrip Screensavers
 
 Multi-visual psychedelic screensaver project for M5Stack Core ESP32 with **60 ULTIMATE visual effects!**
 
@@ -161,6 +161,7 @@ This project combines visual concepts from:
 - Psychedelic-AtomS3 conversion
 - Psychedelic-M5StickC-Plus2
 - Hector-Audio-M5Core (template)
+- Heavy Psychedelic Research
 
 ## Version
 
