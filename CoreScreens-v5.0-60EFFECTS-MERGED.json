@@ -1,0 +1,12 @@
+{
+  "name": "CoreScreens 60 Effects",
+  "version": "5.0",
+  "description": "Ultimate M5Stack Core Screensaver Collection - 60 Psychedelic Visual Effects including 9 Unique Hybrids (Aurora Fire, Meteor Plasma, Snow Matrix, Julia Fire, Mandelbrot Lightning, Dragon DNA, Voronoi Starfield, Firework Tunnel, Smoke Lava, Tetris Rain). Features fractals, plasma, particle systems, geometric patterns, and nature-inspired animations.",
+  "author": "CoreyMillia",
+  "category": "Visual/Entertainment",
+  "file": "CoreScreens-v5.0-60EFFECTS-MERGED.bin",
+  "bootloader": "0x1000",
+  "partition": "0x8000",
+  "app": "0x10000",
+  "chip": "esp32"
+}
